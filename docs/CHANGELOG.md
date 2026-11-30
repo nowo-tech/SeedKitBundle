@@ -7,6 +7,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- REQ-TWIG-004 (0.2.1): 0.2.0 shipped Twig templates without the `twig/extra-bundle` requirement and without the
+  `check-twig-extra` gate. The requirement, the `make check-twig-extra` target, its `release-check` wiring and the CI
+  release gate are now in place (see Added below); hosts must install `twig/extra-bundle` (UPGRADING, to 0.2.1).
+
 ### Added
 
 - REQ-TWIG-004: `twig/extra-bundle` and `twig/string-extra` are required by the package; `make check-twig-extra`

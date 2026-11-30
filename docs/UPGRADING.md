@@ -7,7 +7,16 @@
   - [Tables](#tables)
   - [Configuration](#configuration)
   - [Breaking changes](#breaking-changes)
+- [To 0.2.1](#to-021)
 - [Planned: to 0.2.0](#planned-to-020)
+
+## To 0.2.1
+
+`composer update nowo-tech/seed-kit-bundle` now also installs `twig/extra-bundle` and `twig/string-extra` (^3.12), and
+moves `symfony/twig-bundle`, `symfony/form`, `symfony/validator`, `symfony/security-csrf` and `symfony/translation`
+into the runtime requirements. With Symfony Flex nothing else is needed. Without Flex, register
+`Twig\Extra\TwigExtraBundle\TwigExtraBundle` in `config/bundles.php` (all environments). No configuration, schema or
+API change.
 
 ## To 0.1.0
 
