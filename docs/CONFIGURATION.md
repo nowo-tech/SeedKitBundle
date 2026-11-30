@@ -118,7 +118,13 @@ the upload size. See [TEMPLATES.md](TEMPLATES.md).
 request. Retry policy: a lock conflict or a held lease is retryable (`RecoverableMessageHandlingException` with the
 wait as delay); every other refusal is final (`UnrecoverableMessageHandlingException`, the run is `failed` and
 audited). Queued applies run as the run's actor on the Messenger channel: your checker's `canForActor()` decides, or
-`trust_run_actor: true` grants them; `system` is always refused there.
+`trust_run_actor: true` grants them; `system` is always refused there. With `trust_run_actor: true` the apply is
+authorised at queue time only: a revocation between the queue and the worker picking the run up is not seen, so
+prefer a checker that implements `canForActor()`.
+
+Failure transport: configure `failure_transport` on the Messenger bus. A stray `ApplySeedRun` (for example from
+`messenger:failed:retry`) can resume a `partially_applied` run without a click; it uses the same reviewed plan hash and
+the access check runs again, so it escalates nothing.
 
 `scheduler.enabled` adds the schedule `nowo_seed_kit` (consume `scheduler_nowo_seed_kit`) with `PurgeSeedRuns`: expiry
 of stored documents and deletion of runs older than `runs.history_days`.

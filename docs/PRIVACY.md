@@ -57,7 +57,8 @@ personal-data or secret fields needs a confirmation in the UI (notice + POST) an
 ## Erasure
 
 - `nowo:seed-kit:actor:forget <ref>` nulls the actor reference in every run of that actor; the history (counts,
-  hashes) stays.
+  hashes) stays. The stored document of that actor's open runs stays until `runs.document_ttl` (default 1 hour) or
+  `runs:purge`; run `runs:purge` after `actor:forget` when that window matters.
 - After `runs:purge` nothing of a run remains.
 - SeedKit holds no data subject records of the host: erasing a contact's data stays with the host (and its CRM).
   Re-applying an old seed file could bring erased data back: remove erased subjects from the seed files you keep.

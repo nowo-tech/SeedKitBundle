@@ -82,7 +82,9 @@ Every check that can fail runs before the first write. After that:
 
 One row per (provider, scope) in `<prefix>seed_lease`, primary key `(provider, scope_kind, scope_id)`, binary on
 MySQL / MariaDB. A lease lasts `apply.lease_seconds` (300 s) and is renewed after every committed batch; it is
-released in `finally`, and a crashed run's lease expires by itself. Two applies of the same provider in the same scope
+released in `finally`, and a crashed run's lease expires by itself. Lease expiry uses each application server's own
+clock: keep the clocks in sync (NTP); a skew above `apply.lease_seconds` can let a second holder take a live lease (the
+worst case is a `CONFLICT` retry, because digests are re-checked under the write lock and claims are version-fenced). Two applies of the same provider in the same scope
 never run together: the second one gets `CONFLICT_001` with the seconds to wait (exit 5) and writes nothing. Leases
 are taken in name order, so two multi-provider runs cannot deadlock on each other's leases.
 

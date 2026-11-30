@@ -143,7 +143,7 @@ workflow, the access mapping and the contract test kit: [docs/USAGE.md](docs/USA
 
 ## Demo
 
-`demo/symfony8` (Symfony 8.1, PHP 8.5, http://localhost:8271): FrankenPHP worker mode, MySQL 8.4, UiKit layout, two
+`demo/symfony8` (Symfony 8.2, PHP 8.5, http://localhost:8271): FrankenPHP worker mode, MySQL 8.4, UiKit layout, two
 providers (`catalog.categories` and `catalog.products`, with a reference and a float price), seed files in
 `config/seeds`, a home page with row counts and the last runs, and downloads of the template, the current export and
 the schema for `admin` (may export) and `viewer` (denied), password `demo`. `make -C demo up-symfony8`, then
