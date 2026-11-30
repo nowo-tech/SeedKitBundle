@@ -1,4 +1,4 @@
-# Seed Kit Bundle demo (Symfony 8.1, FrankenPHP worker, MySQL 8.4)
+# Seed Kit Bundle demo (Symfony 8.2, FrankenPHP worker, MySQL 8.4)
 
 ```bash
 make up      # http://localhost:8271 (127.0.0.1 only)

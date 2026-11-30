@@ -4,7 +4,8 @@
 
 | Version | Supported          |
 | ------- | ------------------ |
-| 0.1.x   | :white_check_mark: (tagged only after its immediate REQ-SEC-004 security audit) |
+| 0.2.x   | :white_check_mark: (audit ZFR, verdict SHIP) |
+| 0.1.x   | :x: (superseded by 0.2.x) |
 | < 0.1.0 (unreleased `main` before the first tag) | :x: |
 
 SeedKitBundle is tagged 0.x per slice (0.1.0 core + console, 0.2.0 UI + Messenger), each after its immediate

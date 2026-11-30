@@ -1,4 +1,4 @@
-# Makefile for Seed Kit Bundle demos (Symfony 8.1, FrankenPHP worker mode, MySQL 8.4, UiKit + FormKit)
+# Makefile for Seed Kit Bundle demos (Symfony 8.2, FrankenPHP worker mode, MySQL 8.4, UiKit + FormKit)
 DEMOS := symfony8
 
 .PHONY: help up down update-bundle demo-smoke release-check release-verify clean
@@ -6,8 +6,8 @@ DEMOS := symfony8
 help:
 	@echo "Seed Kit Bundle - Demos"
 	@echo ""
-	@echo "  make up-symfony8 / down-symfony8   Symfony 8.1 demo (http://localhost:8271)"
-	@echo "  make up / down                     Symfony 8.1 demo (primary)"
+	@echo "  make up-symfony8 / down-symfony8   Symfony 8.2 demo (http://localhost:8271)"
+	@echo "  make up / down                     Symfony 8.2 demo (primary)"
 	@echo "  make build-<demo>                  Rebuild a demo image"
 	@echo "  make install-<demo>                Install deps"
 	@echo "  make setup-<demo>                  install + database"

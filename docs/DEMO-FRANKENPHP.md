@@ -66,13 +66,13 @@ The image is the same; the environment decides:
 
 | Service | Image | Notes |
 | --- | --- | --- |
-| `php` | `dunglas/frankenphp:1-php8.5-alpine` | Symfony 8.1; the bundle mounted from the repository root through a Composer path repository; public DNS servers pinned for Composer |
+| `php` | `dunglas/frankenphp:1-php8.5-alpine` | Symfony 8.2; the bundle mounted from the repository root through a Composer path repository; public DNS servers pinned for Composer |
 | `db` | `mysql:8.4` (no host port, REQ-DEMO-006) | Demo credentials on the private Compose network (nothing secret in the repository) |
 
 ## PHP version policy
 
 Symfony 8 demos run on the **newest PHP minor published in the official FrankenPHP images** that the demo's
-`require.php` (`>=8.4,<8.7`) allows: today PHP **8.5**. The demo pins Symfony `8.1.*` (`extra.symfony.require`,
+`require.php` (`>=8.4,<8.7`) allows: today PHP **8.5**. The demo pins Symfony `8.2.*` (`extra.symfony.require`,
 REQ-DEMO-012). When FrankenPHP ships a newer PHP and the constraint allows it, the image moves in a follow-up change
 (REQ-DEMO-010).
 

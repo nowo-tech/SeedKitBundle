@@ -7,6 +7,16 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Fixed
+
+- REQ-TWIG-004 (0.2.1): 0.2.0 shipped Twig templates without the `twig/extra-bundle` requirement and without the
+  `check-twig-extra` gate. The requirement, the `make check-twig-extra` target, its `release-check` wiring and the CI
+  release gate are now in place (see Added below); hosts must install `twig/extra-bundle` (UPGRADING, to 0.2.1).
+
+- Security audit ZFR (0.2.x, SHIP): `docs/SECURITY.md` and `.github/SECURITY.md` now cover 0.2.x (0.1.x superseded);
+  docs: `trust_run_actor` revocation window, `actor:forget` document TTL window, NTP for lease clocks, failure transport
+  for Messenger.
+
 ### Added
 
 - REQ-TWIG-004: `twig/extra-bundle` and `twig/string-extra` are required by the package; `make check-twig-extra`
@@ -17,6 +27,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Changed
 
+- Demo: Symfony 8.2.
 - PHP 8.6: `composer.json` allows PHP below 8.7 (was below 8.6). CI adds a forward-compatibility workflow with a
   PHP 8.6 cell and a Symfony 8.2 cell (both stable, no allowed failures).
 
@@ -60,7 +71,7 @@ core. No schema change: the 0.1 tables already hold the new columns' data.
 - `RunStoreInterface`: `document()`, `findPlanned()`, `transition()`, `expire(..., $staleBefore)`, `heartbeat()`,
   `create(..., $document)`, `list(..., $actor)`, fenced `markBatch(..., $version)` and `finish(..., $version): bool`; `RunRecord`: `manifest`, `version`, `expiresAt`, `hasDocument`, `updatedAt`, planned counts.
 
-### Fixed (security audit ZCE, before any release)
+### Fixed (pre-release security audit, recorded as ZFR; the ZCE ids below are its working labels)
 
 - A web apply killed mid-run (timeout, OOM) no longer leaves the run `running` forever: a run without progress for
   longer than `apply.lease_seconds` is stalled; its actor takes it over (resume after the last committed batch) or
@@ -134,7 +145,7 @@ follow in 0.2.0.
 
 ### Security
 
-Hardening from the pre-release security audit (ZBK); nothing was released before, so no advisory.
+Hardening from the pre-release security audit (recorded as ZFR); nothing was released before, so no advisory.
 
 - The YAML pre-scanner also checks the node after a `:` that follows a quoted flow key without a space (`{"k":*a}`,
   `{'k':!!binary …}`), after any `:` inside a flow collection and after a run of `:`, so anchors, aliases and tags can

@@ -24,9 +24,10 @@
 
 ## Scope
 
-This document covers SeedKitBundle 0.1.x: the provider SPI, the document reader and writer, schema validation, the
+This document covers SeedKitBundle 0.2.x (core, console, UI and Messenger): the provider SPI, the document reader and writer, schema validation, the
 planner and applier, the run and lease tables, the access guard and voter, the console commands, the AuditKit and
-Vault bridges and the contract test kit. The 0.2 UI and Messenger apply get their own section and audit. Privacy
+Vault bridges and the contract test kit. The 0.2 UI and Messenger apply have their own section below. The recorded audit of 0.2.x is ZFR (verdict SHIP, no
+High or Medium finding; its Low findings are folded into 0.2.1). Privacy
 (GDPR) is in [PRIVACY.md](PRIVACY.md); the policy for reporting vulnerabilities is in
 [`.github/SECURITY.md`](../.github/SECURITY.md).
 
