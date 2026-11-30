@@ -7,6 +7,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-11-30
+
 ### Fixed
 
 - REQ-TWIG-004 (0.2.1): 0.2.0 shipped Twig templates without the `twig/extra-bundle` requirement and without the
