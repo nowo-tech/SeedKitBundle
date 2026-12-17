@@ -4,6 +4,7 @@
 
 - [Write paths](#write-paths)
 - [How an apply runs](#how-an-apply-runs)
+  - [Stored runs (0.2)](#stored-runs-02)
 - [Atomicity](#atomicity)
 - [Leases](#leases)
 - [Batch digests and row locks](#batch-digests-and-row-locks)

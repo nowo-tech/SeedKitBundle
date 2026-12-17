@@ -11,6 +11,7 @@
   - [Table prefix](#table-prefix)
   - [Columns](#columns)
 - [Optional packages](#optional-packages)
+  - [UI routes (0.2)](#ui-routes-02)
 - [First provider and first run](#first-provider-and-first-run)
 
 ## Require the package

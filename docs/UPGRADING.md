@@ -2,13 +2,17 @@
 
 ## Table of contents
 
+- [To 0.2.1](#to-021)
 - [To 0.1.0](#to-010)
   - [First release](#first-release)
   - [Tables](#tables)
   - [Configuration](#configuration)
   - [Breaking changes](#breaking-changes)
-- [To 0.2.1](#to-021)
-- [Planned: to 0.2.0](#planned-to-020)
+- [To 0.2.0](#to-020)
+  - [Nothing to do unless you enable the new features](#nothing-to-do-unless-you-enable-the-new-features)
+  - [Turning the pages on](#turning-the-pages-on)
+  - [Turning the asynchronous apply on](#turning-the-asynchronous-apply-on)
+  - [Breaking changes (0.x minor)](#breaking-changes-0x-minor)
 
 ## To 0.2.1
 

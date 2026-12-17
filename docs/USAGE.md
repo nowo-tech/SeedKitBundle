@@ -35,6 +35,10 @@
 - [Errors](#errors)
 - [Calling the operations from PHP](#calling-the-operations-from-php)
 - [Import / export pages](#import--export-pages)
+  - [Asynchronous apply](#asynchronous-apply)
+  - [Current scope without an id in the path](#current-scope-without-an-id-in-the-path)
+  - [A run that stopped responding](#a-run-that-stopped-responding)
+  - [Document expiry](#document-expiry)
 
 ## Concepts
 
