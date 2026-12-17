@@ -60,6 +60,7 @@ Packagist before the first tag. What 0.1.0 implements differently from the text 
   - [23.2 Symfony Beacon (QB-SK)](#232-symfony-beacon-qb-sk)
 - [24. Deviations in 0.1.0](#24-deviations-in-010)
 - [25. Deviations in 0.2.0](#25-deviations-in-020)
+  - [25.1 Symfony Beacon, 0.2 answers (2026-11-26)](#251-symfony-beacon-02-answers-2026-11-26)
 
 ## Summary (10 lines)
 
